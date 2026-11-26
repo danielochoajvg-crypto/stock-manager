@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+inventory.db
+inventory.db-*
+build/
+dist/
+*.spec
+.env
